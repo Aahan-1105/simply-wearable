@@ -34,6 +34,12 @@ Finished PCB Excluding Ground Fill
 
 Finished Schematic
 
+<img width="418" height="549" alt="image" src="https://github.com/user-attachments/assets/c04841fc-550c-4106-9e09-76b82621693a" />
+
+<img width="666" height="494" alt="SCR-20261024-rrav" src="https://github.com/user-attachments/assets/00dec26d-8e20-4b10-8734-79a8023b91ce" />
+
+KiCad 3D Model
+
 <img width="614" height="407" alt="SCR-20261017-nghu" src="https://github.com/user-attachments/assets/a5bea078-19d3-4e24-a6ad-d20398aff1ab" />
 
 Finished PCB Assembly
